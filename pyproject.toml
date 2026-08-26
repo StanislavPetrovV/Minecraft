@@ -2,18 +2,16 @@
 name = "spvmc"
 version = "v1.0.0"
 description = "A Minecraft clone."
-
 authors = [
-    {name = "StanislavPetrovV"}
+  {name = "StanislavPetrovV", email = "stvi4@outlook.com"}
 ]
-
 dependencies = [
-    "pygame>=2.5.0"
-    "moderngl>=5.8.2"
-    "numba>=0.57.1"
-    "PyGLM>=2.7.0"
-    "numpy>=1.21"
-    "opensimplex[numpy]>=0.4.4"
+  "pygame>=2.5.0",
+  "moderngl>=5.8.2",
+  "numba>=0.57.1",
+  "PyGLM>=2.7.0",
+  "numpy>=1.21",
+  "opensimplex[numpy]>=0.4.4"
 ]
 
 [project.scripts]
