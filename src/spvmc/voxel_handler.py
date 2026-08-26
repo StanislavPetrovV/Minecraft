@@ -1,5 +1,5 @@
-from spmc.settings import *
-from spmc.meshes.chunk_mesh_builder import get_chunk_index
+from spvmc.settings import *
+from spvmc.meshes.chunk_mesh_builder import get_chunk_index
 
 
 class VoxelHandler:

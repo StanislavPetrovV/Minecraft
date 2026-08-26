@@ -1,4 +1,4 @@
-from spmc.settings import *
+from spvmc.settings import *
 
 
 class ShaderProgram:

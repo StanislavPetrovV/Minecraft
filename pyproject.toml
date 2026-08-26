@@ -1,5 +1,5 @@
 [project]
-name = "spmc"
+name = "spvmc"
 version = "1.0.0"
 description = "A Minecraft clone."
 
@@ -8,4 +8,4 @@ authors = [
 ]
 
 [project.scripts]
-spmc = "spmc:cli.main"
+spvmc = "spvmc:cli.main"

@@ -1,5 +1,5 @@
-from spmc.settings import *
-from spmc.meshes.base_mesh import BaseMesh
+from spvmc.settings import *
+from spvmc.meshes.base_mesh import BaseMesh
 
 
 class CubeMesh(BaseMesh):

@@ -1,6 +1,6 @@
-from spmc.noise import noise2, noise3
+from spvmc.noise import noise2, noise3
 from random import random
-from spmc.settings import *
+from spvmc.settings import *
 
 
 @njit

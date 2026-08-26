@@ -1,7 +1,7 @@
-from spmc.settings import *
-from spmc.meshes.chunk_mesh import ChunkMesh
+from spvmc.settings import *
+from spvmc.meshes.chunk_mesh import ChunkMesh
 import random
-from spmc.terrain_gen import *
+from spvmc.terrain_gen import *
 
 
 class Chunk:

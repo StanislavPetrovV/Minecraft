@@ -1,6 +1,6 @@
-from spmc.settings import *
-from spmc.world_objects.chunk import Chunk
-from spmc.voxel_handler import VoxelHandler
+from spvmc.settings import *
+from spvmc.world_objects.chunk import Chunk
+from spvmc.voxel_handler import VoxelHandler
 
 
 class World:

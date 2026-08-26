@@ -1,9 +1,9 @@
-from spmc.settings import *
+from spvmc.settings import *
 import moderngl as mgl
-from spmc.world import World
-from spmc.world_objects.voxel_marker import VoxelMarker
-from spmc.world_objects.water import Water
-from spmc.world_objects.clouds import Clouds
+from spvmc.world import World
+from spvmc.world_objects.voxel_marker import VoxelMarker
+from spvmc.world_objects.water import Water
+from spvmc.world_objects.clouds import Clouds
 
 
 class Scene:

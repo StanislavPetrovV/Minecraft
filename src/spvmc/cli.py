@@ -2,12 +2,12 @@ import moderngl as mgl
 import pygame as pg
 import sys
 
-import spmc
-from spmc.settings import *
-from spmc.textures import *
-from spmc.player import *
-from spmc.shader_program import *
-from spmc.scene import *
+import spvmc
+from spvmc.settings import *
+from spvmc.textures import *
+from spvmc.player import *
+from spvmc.shader_program import *
+from spvmc.scene import *
 
 
 class VoxelEngine:

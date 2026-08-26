@@ -1,6 +1,6 @@
-from spmc.settings import *
-from spmc.meshes.base_mesh import BaseMesh
-from spmc.noise import *
+from spvmc.settings import *
+from spvmc.meshes.base_mesh import BaseMesh
+from spvmc.noise import *
 
 
 class CloudMesh(BaseMesh):

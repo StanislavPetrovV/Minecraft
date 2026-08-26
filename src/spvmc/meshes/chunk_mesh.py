@@ -1,5 +1,5 @@
-from spmc.meshes.base_mesh import BaseMesh
-from spmc.meshes.chunk_mesh_builder import build_chunk_mesh
+from spvmc.meshes.base_mesh import BaseMesh
+from spvmc.meshes.chunk_mesh_builder import build_chunk_mesh
 
 
 class ChunkMesh(BaseMesh):

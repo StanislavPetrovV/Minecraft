@@ -1,5 +1,5 @@
-from spmc.settings import *
-from spmc.meshes.cloud_mesh import CloudMesh
+from spvmc.settings import *
+from spvmc.meshes.cloud_mesh import CloudMesh
 
 
 class Clouds:

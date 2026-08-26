@@ -1,5 +1,5 @@
-from spmc.settings import *
-from spmc.meshes.cube_mesh import CubeMesh
+from spvmc.settings import *
+from spvmc.meshes.cube_mesh import CubeMesh
 
 
 class VoxelMarker:
