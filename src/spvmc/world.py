@@ -1,13 +1,13 @@
-from settings import *
-from world_objects.chunk import Chunk
-from voxel_handler import VoxelHandler
+from spvmc.settings import *
+from spvmc.world_objects.chunk import Chunk
+from spvmc.voxel_handler import VoxelHandler
 
 
 class World:
     def __init__(self, app):
         self.app = app
         self.chunks = [None for _ in range(WORLD_VOL)]
-        self.voxels = np.empty([WORLD_VOL, CHUNK_VOL], dtype='uint8')
+        self.voxels = np.empty([WORLD_VOL, CHUNK_VOL], dtype="uint8")
         self.build_chunks()
         self.build_chunk_mesh()
         self.voxel_handler = VoxelHandler(self)

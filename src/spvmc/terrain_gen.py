@@ -1,6 +1,6 @@
-from noise import noise2, noise3
+from spvmc.noise import noise2, noise3
 from random import random
-from settings import *
+from spvmc.settings import *
 
 
 @njit
@@ -26,7 +26,7 @@ def get_height(x, z):
     height += noise2(x * f4, z * f4) * a4 + a4
     height += noise2(x * f8, z * f8) * a8 - a8
 
-    height = max(height,  noise2(x * f8, z * f8) + 2)
+    height = max(height, noise2(x * f8, z * f8) + 2)
     height *= island
 
     return int(height)
@@ -43,8 +43,10 @@ def set_voxel_id(voxels, x, y, z, wx, wy, wz, world_height):
 
     if wy < world_height - 1:
         # create caves
-        if (noise3(wx * 0.09, wy * 0.09, wz * 0.09) > 0 and
-                noise2(wx * 0.1, wz * 0.1) * 3 + 3 < wy < world_height - 10):
+        if (
+            noise3(wx * 0.09, wy * 0.09, wz * 0.09) > 0
+            and noise2(wx * 0.1, wz * 0.1) * 3 + 3 < wy < world_height - 10
+        ):
             voxel_id = 0
 
         else:

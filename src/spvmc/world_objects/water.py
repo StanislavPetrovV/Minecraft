@@ -1,5 +1,5 @@
-from meshes.quad_mesh import QuadMesh
-from settings import *
+from spvmc.meshes.quad_mesh import QuadMesh
+from spvmc.settings import *
 
 
 class Water:
