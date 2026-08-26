@@ -1,5 +1,5 @@
-from settings import *
-from frustum import Frustum
+from spmc.settings import *
+from spmc.frustum import Frustum
 
 
 class Camera:

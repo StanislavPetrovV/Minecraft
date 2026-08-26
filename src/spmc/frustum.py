@@ -1,4 +1,4 @@
-from settings import *
+from spmc.settings import *
 
 
 class Frustum:

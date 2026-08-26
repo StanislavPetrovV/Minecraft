@@ -1,6 +1,6 @@
 import pygame as pg
-from camera import Camera
-from settings import *
+from spmc.camera import Camera
+from spmc.settings import *
 
 
 class Player(Camera):

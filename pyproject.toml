@@ -1,0 +1,11 @@
+[project]
+name = "spmc"
+version = "1.0.0"
+description = "A Minecraft clone."
+
+authors = [
+    {name = "StanislavPetrovV"}
+]
+
+[project.scripts]
+spmc = "spmc:cli.main"
